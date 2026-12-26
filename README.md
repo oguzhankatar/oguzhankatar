@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/oguzhankatar?tab=repositories"><img src="assets/hero.svg" width="100%" alt="Oğuzhan Katar. Explainable AI, numerical analysis, cryptanalysis. Fırat University, Elazığ. A lone samurai stands before a blood-red moon while wind moves through the pampas grass."></a>
+  <a href="https://github.com/oguzhankatar?tab=repositories"><img src="assets/dr-oguzhan-katar.svg" width="100%" alt="Dr. Oğuzhan Katar. Explainable AI, numerical analysis, cryptanalysis. Fırat University, Elazığ. A lone samurai stands before a blood-red moon while wind moves through the pampas grass."></a>
 </p>
 
 <p align="center">
